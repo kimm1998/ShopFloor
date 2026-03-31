@@ -1,0 +1,45 @@
+{
+  "id": "3255ab1f-21e5-43a7-ad81-a5272a2ff635",
+  "name": "ShopFloor",
+  "publisher": "OnTarget",
+  "version": "1.0.0.55",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "ba1776ba-1198-4b4c-a61e-c4612f1880d5",
+      "version": "2.15.9155.1",
+      "publisher": "Insight Works",
+      "name": "IWorks Common"
+    },
+    {
+      "id": "5c09f130-cd9d-48da-960b-c493e7ab9d13",
+      "version": "1.0.0.9",
+      "publisher": "Default Publisher",
+      "name": "Devinci"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "25.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50199
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "14.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
