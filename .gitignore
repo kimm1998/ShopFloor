@@ -1,0 +1,5 @@
+.vscode/launch.json
+.vscode/.alcache/
+.alpackages/
+.altestrunner/
+*.app

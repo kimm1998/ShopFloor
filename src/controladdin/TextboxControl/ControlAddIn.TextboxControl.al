@@ -18,8 +18,7 @@ controladdin "TextboxControl"
 
 
     procedure refocusInput();
-    procedure refocusInput2(FieldNo: Text);
-    procedure GetValue(y: text);
+    procedure GetValue();
 
     event OnInitialized();
     event OnFocusOut(Value: Text)

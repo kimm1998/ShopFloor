@@ -16,5 +16,4 @@ controladdin "SetFieldFocus"
     event Ready()
 
     procedure SetFocusOnField(FieldNo: Text)
-    procedure refocusInput2(FieldNo: Text);
 }

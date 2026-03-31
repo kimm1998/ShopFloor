@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const barcode = event.target.value?.trim();
             if (barcode) {
                 invokeOnFocusOut(barcode);
-                refocusInput(6);
+                refocusInput();
             }
         }
     }
@@ -53,7 +53,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     function SetFocusOnField(fieldNo) {
-        const inp = window.parent.document.querySelector(`[controlname^='${fieldNo}'] input`).focus();
+        const el = window.parent.document.querySelector(`[controlname^='${fieldNo}'] input`);
+        if (el) el.focus();
     }
 
 });
@@ -61,7 +62,6 @@ document.addEventListener("DOMContentLoaded", () => {
 // --- Global Functions ---
 
 function refocusInput() {
-    console.log('z');
     clearInput();
     setTimeout(() => {
         const input = document.getElementById('barcodeInput');
@@ -69,17 +69,9 @@ function refocusInput() {
     }, 100); // Delay gives browser time to complete blur/focusout handling
 }
 
-function refocusInput2(fieldNo) {
-    console.log('x');
-    setTimeout(() => {
-        const input2 = document.getElementById('bagee');
-        console.log(input2);
-        if (input2) input2.focus();
-    }, 10000); // Delay gives browser time to complete blur/focusout handling
-}
-
-function GetValue(x) {
-    x = document.getElementById('barcodeInput');
+function GetValue() {
+    const input = document.getElementById('barcodeInput');
+    return input ? input.value : '';
 }
 
 function clearInput() {
